@@ -28,3 +28,7 @@ Saat hanya dua tes tambah dijalankan, tiga dari lima pernyataan tercakup (60%). 
 ## Codecov
 
 Untuk mengaktifkan unggahan, hubungkan repository ke Codecov. Di GitHub Actions, tambahkan secret CODECOV_TOKEN dan variable ENABLE_CODECOV dengan nilai true. Tanpa keduanya, biarkan variabel tidak disetel. Batas pytest 80% tetap aktif.
+
+## Verifikasi
+
+Periksa job quality pada commit terbaru sebelum merge.
