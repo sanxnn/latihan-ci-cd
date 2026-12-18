@@ -1,5 +1,3 @@
-import os
-
 def tambah(a, b):
     return a+b
 
